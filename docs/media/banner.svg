@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="AetherOps">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#10243d"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5ee7ff"/>
+      <stop offset="1" stop-color="#8b7cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="1080" cy="40" r="180" fill="#5ee7ff" opacity="0.06"/>
+  <circle cx="180" cy="320" r="140" fill="#8b7cff" opacity="0.08"/>
+  <g transform="translate(88 108)">
+    <path d="M72 8l46 26v52L72 112 26 86V34z" fill="none" stroke="url(#glow)" stroke-width="6"/>
+    <circle cx="72" cy="60" r="16" fill="#8b7cff"/>
+    <path d="M72 28v16M72 76v16M40 60h16M88 60h16" stroke="#5ee7ff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="250" y="168" fill="#e8f6ff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="700">AetherOps</text>
+  <text x="252" y="214" fill="#9ec9dc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28">Windows and domain operations console</text>
+  <text x="252" y="258" fill="#5ee7ff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20">154 actions  ·  5 themes  ·  Domain Scripts  ·  sample fleet on example.test</text>
+</svg>

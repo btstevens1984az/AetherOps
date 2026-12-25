@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="AetherOps mark">
+  <rect width="128" height="128" rx="32" fill="#07111f"/>
+  <path d="M64 16l36 20v40L64 112 28 76V36z" fill="none" stroke="#5ee7ff" stroke-width="6"/>
+  <circle cx="64" cy="64" r="14" fill="#8b7cff"/>
+  <path d="M64 36v16M64 76v16M36 64h16M76 64h16" stroke="#5ee7ff" stroke-width="5" stroke-linecap="round"/>
+</svg>

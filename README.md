@@ -3,7 +3,7 @@
 <img src="docs/media/banner.svg" alt="AetherOps — Windows and domain operations console" width="920" />
 
 <p>
-  <a href="../../actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/badge/CI-catalog%20%2B%20build-5ee7ff" /></a>
+  <a href="https://github.com/btstevens1984az/AetherOps/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/badge/CI-catalog%20%2B%20build-5ee7ff" /></a>
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-5ee7ff" />
   <img alt="Actions: 154" src="https://img.shields.io/badge/actions-154-8b7cff" />
   <img alt="Themes: 5" src="https://img.shields.io/badge/themes-5-3dff9a" />
